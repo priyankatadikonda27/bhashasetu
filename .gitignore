@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+backend/data/
+backend/eval/*_results.csv
+backend/eval/recordings/*
+!backend/eval/recordings/transcripts.csv
+.DS_Store
+backend/eval/photos/*
+!backend/eval/photos/truth.csv
+
+# fine-tuning: downloaded data and per-sentence outputs (the adapter itself is small and can be committed)
+backend/finetune/data/
+backend/finetune/test_outputs.csv

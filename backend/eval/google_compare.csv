@@ -1,0 +1,27 @@
+src,tgt,source,reference,google
+eng_Latn,tel_Telu,Where is the railway station?,రైల్వే స్టేషన్ ఎక్కడ ఉంది?,రైల్వే స్టేషన్ ఎక్కడ ఉంది?
+eng_Latn,tel_Telu,I am going to college tomorrow.,నేను రేపు కాలేజీకి వెళ్తున్నాను.,నేను రేపు కళాశాలకు వెళ్తున్నాను.
+eng_Latn,tel_Telu,What is your name?,మీ పేరు ఏమిటి?,మీ పేరు ఏమిటి?
+eng_Latn,tel_Telu,Please give me a glass of water.,దయచేసి నాకు ఒక గ్లాసు నీళ్ళు ఇవ్వండి.,దయచేసి నాకు ఒక గ్లాసు నీళ్లు ఇవ్వండి.
+eng_Latn,hin_Deva,Where is the railway station?,रेलवे स्टेशन कहाँ है?,रेलवे स्टेशन कहाँ है?
+eng_Latn,hin_Deva,I want a cup of tea.,मुझे एक कप चाय चाहिए।,मुझे एक कप चाय चाहिए।
+eng_Latn,hin_Deva,What is your name?,आपका नाम क्या है?,आपका क्या नाम है?
+eng_Latn,hin_Deva,How much does this cost?,इसकी कीमत कितनी है?,इस की कीमत क्या होगी?
+tel_Telu,eng_Latn,నా పేరు ప్రియాంక.,My name is Priyanka.,My name is Priyanka.
+tel_Telu,eng_Latn,నేను బీటెక్ చదువుతున్నాను.,I am studying B.Tech.,I am studying B.Tech.
+tel_Telu,eng_Latn,ఈ రోజు వాతావరణం బాగుంది.,The weather is nice today.,The weather is nice today.
+tel_Telu,eng_Latn,బస్ స్టాండ్ ఎక్కడ ఉంది?,Where is the bus stand?,Where is the bus stand?
+hin_Deva,eng_Latn,मुझे एक कप चाय चाहिए।,I want a cup of tea.,I would like a cup of tea.
+hin_Deva,eng_Latn,आज मौसम अच्छा है।,The weather is good today.,The weather is nice today.
+hin_Deva,eng_Latn,आपका नाम क्या है?,What is your name?,What is your name?
+hin_Deva,eng_Latn,मैं कल कॉलेज जाऊँगा।,I will go to college tomorrow.,I will go to college tomorrow.
+eng_Latn,tel_Telu,Could you please tell me how to get to the bus stand from here?,,ఇక్కడి నుండి బస్సు స్టాండ్‌కు ఎలా వెళ్లాలో దయచేసి చెబుతారా?
+eng_Latn,tel_Telu,The doctor will be available after five in the evening.,,వైద్యుడు సాయంత్రం ఐదు గంటల తర్వాత అందుబాటులో ఉంటారు.
+eng_Latn,tel_Telu,"Don't worry, everything will be fine.",,"చింతించకండి, అంతా బాగుంటుంది."
+eng_Latn,hin_Deva,I have been waiting for you for an hour.,,मैं एक घंटे से आपका इंतज़ार कर रहा हूँ।
+eng_Latn,hin_Deva,Please switch off your phone during the exam.,,कृपया परीक्षा के दौरान अपना फ़ोन बंद रखें।
+tel_Telu,eng_Latn,మీరు భోజనం చేశారా?,,Have you had your meal?
+tel_Telu,eng_Latn,రేపు పరీక్ష ఉంది కాబట్టి ఈ రోజు బాగా చదువుకోవాలి.,,"Since there is an exam tomorrow, I need to study well today."
+tel_Telu,eng_Latn,ఈ బస్సు విజయవాడకు వెళ్తుందా?,,Does this bus go to Vijayawada?
+hin_Deva,eng_Latn,क्या आप मेरी मदद कर सकते हैं?,,Can you help me?
+hin_Deva,eng_Latn,बारिश की वजह से ट्रेन देर से आएगी।,,The train will be late due to the rain.

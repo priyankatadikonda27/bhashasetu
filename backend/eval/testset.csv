@@ -1,0 +1,17 @@
+src,tgt,source,reference
+eng_Latn,tel_Telu,Where is the railway station?,రైల్వే స్టేషన్ ఎక్కడ ఉంది?
+eng_Latn,tel_Telu,I am going to college tomorrow.,నేను రేపు కాలేజీకి వెళ్తున్నాను.
+eng_Latn,tel_Telu,What is your name?,మీ పేరు ఏమిటి?
+eng_Latn,tel_Telu,Please give me a glass of water.,దయచేసి నాకు ఒక గ్లాసు నీళ్ళు ఇవ్వండి.
+eng_Latn,hin_Deva,Where is the railway station?,रेलवे स्टेशन कहाँ है?
+eng_Latn,hin_Deva,I want a cup of tea.,मुझे एक कप चाय चाहिए।
+eng_Latn,hin_Deva,What is your name?,आपका नाम क्या है?
+eng_Latn,hin_Deva,How much does this cost?,इसकी कीमत कितनी है?
+tel_Telu,eng_Latn,నా పేరు ప్రియాంక.,My name is Priyanka.
+tel_Telu,eng_Latn,నేను బీటెక్ చదువుతున్నాను.,I am studying B.Tech.
+tel_Telu,eng_Latn,ఈ రోజు వాతావరణం బాగుంది.,The weather is nice today.
+tel_Telu,eng_Latn,బస్ స్టాండ్ ఎక్కడ ఉంది?,Where is the bus stand?
+hin_Deva,eng_Latn,मुझे एक कप चाय चाहिए।,I want a cup of tea.
+hin_Deva,eng_Latn,आज मौसम अच्छा है।,The weather is good today.
+hin_Deva,eng_Latn,आपका नाम क्या है?,What is your name?
+hin_Deva,eng_Latn,मैं कल कॉलेज जाऊँगा।,I will go to college tomorrow.

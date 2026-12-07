@@ -1,0 +1,21 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-multipart
+torch>=2.2
+transformers>=4.44,<4.47
+peft==0.13.2               # LoRA fine-tuning (newer versions pull transformers 5, which breaks IndicTrans2)
+pyarrow                    # reads the IN22-Conv dataset
+parler-tts @ git+https://github.com/huggingface/parler-tts.git
+sentencepiece==0.2.1        # 0.2.2+ ships protobuf-7 code, which breaks the clear voice (Parler needs protobuf<5)
+protobuf>=4.21,<5,!=4.24.0
+sacremoses
+IndicTransToolkit
+faster-whisper>=1.0
+uroman
+easyocr>=1.7
+Pillow
+pillow-heif
+sacrebleu
+httpx
+pytest
