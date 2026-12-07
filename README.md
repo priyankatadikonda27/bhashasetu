@@ -2,8 +2,6 @@
 
 An AI translator for **English and 12 Indian languages** that works with text, voice and photos, and runs entirely on your own computer.
 
-**Live demo:** https://huggingface.co/spaces/priyankatadikonda/bhashasetu
-
 **Languages:** English, Hindi, Telugu, Tamil, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia, Assamese, Urdu
 
 ## Features
@@ -58,6 +56,15 @@ Opens http://127.0.0.1:8000 in your browser. The first start downloads the model
 
 For higher accuracy (slower, larger models): `QUALITY=best ./start.sh`
 
+### Share a live demo
+
+Anyone can use the app from a public link while it runs on your computer:
+```bash
+PUBLIC_DEMO=1 ./start.sh                              # terminal 1 ("My voice" switched off for visitors)
+cloudflared tunnel --url http://127.0.0.1:8000        # terminal 2 (install: brew install cloudflared)
+```
+Share the `https://….trycloudflare.com` link it prints. The link works while both terminals are open.
+
 ## Results
 
 **Compared with Google Translate** (English → each language, December 2026):
@@ -108,7 +115,6 @@ backend/
   finetune/          LoRA fine-tuning script, trained adapter and results
   tests/             automated tests
   doctor.py          setup health check
-deploy/huggingface/  files for the live demo website
 start.sh             starts the app
 ```
 
@@ -117,7 +123,7 @@ start.sh             starts the app
 - Voice input does not support Odia.
 - Photo mode does not support Malayalam, Gujarati, Punjabi or Odia.
 - Hindi/Marathi and Bengali/Assamese share a script, so select the language manually for best results.
-- The live demo runs on a free CPU server: it uses the faster standard voice instead of the clear voice, has no "My voice", and the first request after a quiet period takes 1–2 minutes while it wakes up.
+- Needs a computer with about 8 GB of free memory; free web hosts (Vercel, Netlify, free Hugging Face Spaces) cannot run the models.
 
 ## Credits
 
